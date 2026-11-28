@@ -1,6 +1,6 @@
 # Antigravity 全量深度汉化套件 (Antigravity Full Deep Chinese Suite)
 
-专为 **Google Antigravity** 打造的旗舰级全量本地化与汉化工具套件。
+专为 **Google Antigravity 2.36!!!!!!!!** 打造的旗舰级全量本地化与汉化工具套件。
 
 全面整合并注入社区 **4,920+ 词条实词库**、**Web UI 动态 DOM 拦截引擎**与**原生系统层**，实现无死角、原汁原味的深度中文开发环境。
 
